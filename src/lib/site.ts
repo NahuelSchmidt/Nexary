@@ -22,12 +22,14 @@ export const navLinks = [
 
 export const GITHUB_URL = 'https://github.com/NahuelSchmidt';
 
-// Booking API of the Nexary CRM. While it's not set, the #agendar section works on its own:
-// it offers the hours below and the visitor confirms the booking by sending a WhatsApp message.
-// Set NEXT_PUBLIC_BOOKING_API_URL (e.g. https://crm-umber-five.vercel.app/api/public/booking/nexary)
-// to switch to CRM bookings with automatic confirmation and reminders.
-export const BOOKING_API_URL: string | null = process.env.NEXT_PUBLIC_BOOKING_API_URL || null;
+// Booking API of the Nexary CRM: free slots come from its agenda, and a booking lands there with
+// WhatsApp confirmation and reminders. Set NEXT_PUBLIC_BOOKING_API_URL=off to fall back to the
+// WhatsApp mode (fixed BOOKING_HOURS, the visitor sends the booking as a WhatsApp message).
+const BOOKING_API_ENV = process.env.NEXT_PUBLIC_BOOKING_API_URL;
+export const BOOKING_API_URL: string | null =
+  BOOKING_API_ENV === 'off' ? null : BOOKING_API_ENV || 'https://crm-umber-five.vercel.app/api/public/booking/nexary';
 
+// Only used in the WhatsApp mode.
 export const BOOKING_HOURS = {
   days: [1, 2, 3, 4, 5], // lunes a viernes
   from: '08:00',

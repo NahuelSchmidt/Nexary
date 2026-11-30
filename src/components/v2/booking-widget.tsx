@@ -116,7 +116,8 @@ export function BookingWidget() {
     try {
       const res = await fetch(BOOKING_API_URL, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        // text/plain keeps it a "simple" request (no CORS preflight); the CRM parses the JSON body.
+        headers: { 'Content-Type': 'text/plain' },
         body: JSON.stringify({
           startsAt: slot,
           format,
