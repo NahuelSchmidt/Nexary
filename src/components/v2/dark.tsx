@@ -7,7 +7,7 @@ import { DrawLines } from '@/components/v2/scenes';
 import { BlurWords, Magnetic } from '@/components/v2/interact';
 import HeroTyper from '@/components/v2/hero-typer';
 import { projects } from '@/lib/projects';
-import { whatsAppLink, whatsAppWebLink } from '@/lib/site';
+import { whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
 
 const Lines = ({ widths }: { widths: number[] }) => (
   <div className="flex flex-col items-center gap-16">
@@ -35,14 +35,14 @@ export function Hero() {
               en&nbsp;
             </span>
             <span className="v2-in" style={{ animationDelay: '0.42s' }}>
-              <HeroTyper phrases={['piloto automático.', 'orden.', 'tiempo real.', 'tu bolsillo.', 'una app.', 'un solo sistema.']} />
+              <HeroTyper phrases={['piloto automático.', 'orden.', 'tiempo real.', 'tu bolsillo.', 'una app.', 'la era de la IA.', 'un solo sistema.']} />
             </span>
           </span>
         </h1>
         <div className="mt-10 w-full max-w-3xl">
           <div className="v2-line v2-draw" style={{ animationDelay: '0.7s' }} />
           <p className="v2-in py-3 text-base text-white/85 md:text-lg" style={{ animationDelay: '0.85s' }}>
-            Sistemas de gestión, apps móviles, SaaS, aplicaciones web y sitios. Todo a medida.
+            Sistemas de gestión, apps móviles, SaaS, aplicaciones web e inteligencia artificial. Todo a medida.
           </p>
           <div className="v2-line v2-draw" style={{ animationDelay: '0.8s' }} />
         </div>
@@ -69,8 +69,11 @@ export function Hero() {
          </div>
         </div>
         <div className="v2-in" style={{ animationDelay: '1.2s' }}>
-          <a href={whatsAppWebLink} target="_blank" rel="noopener noreferrer" className="group mt-5 inline-flex items-center gap-1.5 text-sm text-white/55 transition-colors hover:text-white">
-            ¿Necesitás una página web? <span className="text-white/80 underline decoration-primary/60 underline-offset-4 group-hover:decoration-primary">También la hacemos</span> <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+          <a href={whatsAppAiLink} target="_blank" rel="noopener noreferrer" className="group mt-5 block text-balance text-center text-sm text-white/55 transition-colors hover:text-white">
+            ¿Querés sumar IA a tu negocio? <span className="text-white/80 underline decoration-primary/60 underline-offset-4 group-hover:decoration-primary">Te la implementamos</span> <ArrowRight className="inline h-3.5 w-3.5 align-[-2px] transition-transform group-hover:translate-x-0.5" />
+          </a>
+          <a href={whatsAppWebLink} target="_blank" rel="noopener noreferrer" className="group mt-2 block text-balance text-center text-sm text-white/55 transition-colors hover:text-white">
+            ¿Necesitás una página web? <span className="text-white/80 underline decoration-primary/60 underline-offset-4 group-hover:decoration-primary">También la hacemos</span> <ArrowRight className="inline h-3.5 w-3.5 align-[-2px] transition-transform group-hover:translate-x-0.5" />
           </a>
         </div>
         <div className="mt-16 w-full max-w-xl">
