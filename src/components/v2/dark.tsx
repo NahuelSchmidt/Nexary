@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, ChevronDown, Eye, MessagesSquare, MousePointerClick } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, Eye, MessagesSquare, MousePointerClick } from 'lucide-react';
 import Reveal from '@/components/effects/reveal';
 import ShowcaseVideo from '@/components/v2/showcase-video';
 import { DrawLines } from '@/components/v2/scenes';
@@ -47,6 +47,7 @@ export function Hero() {
           <div className="v2-line v2-draw" style={{ animationDelay: '0.8s' }} />
         </div>
         <div className="v2-in mt-8" style={{ animationDelay: '1.05s' }}>
+         <div className="flex flex-col items-center gap-3 sm:flex-row">
           <Magnetic>
             <a
               href={whatsAppLink}
@@ -57,6 +58,15 @@ export function Hero() {
               Quiero mi sistema <ArrowRight className="h-4 w-4" />
             </a>
           </Magnetic>
+          <Magnetic>
+            <a
+              href="/#agendar"
+              className="inline-flex items-center gap-2 rounded-md border border-white/20 px-6 py-3.5 text-base font-medium text-white transition-colors hover:border-primary/70 hover:text-primary"
+            >
+              <CalendarDays className="h-4 w-4" /> Agendar llamada
+            </a>
+          </Magnetic>
+         </div>
         </div>
         <div className="v2-in" style={{ animationDelay: '1.2s' }}>
           <a href={whatsAppWebLink} target="_blank" rel="noopener noreferrer" className="group mt-5 inline-flex items-center gap-1.5 text-sm text-white/55 transition-colors hover:text-white">

@@ -12,6 +12,7 @@ const LINKS = [
   { href: '/#proyectos', label: 'Proyectos' },
   { href: '/#proceso', label: 'Cómo trabajamos' },
   { href: '/#faq', label: 'Preguntas' },
+  { href: '/#agendar', label: 'Agendar llamada' },
 ];
 
 export function WhatsAppIcon({ className }: { className?: string }) {

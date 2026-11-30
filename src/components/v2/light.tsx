@@ -5,7 +5,8 @@ import { testimonials } from '@/lib/testimonials';
 import { RiseText, ZoomScene } from '@/components/v2/scenes';
 import { MockBuild, MockChat, MockLaunch, MockProposal } from '@/components/v2/mocks';
 import { Magnetic, SpotCard } from '@/components/v2/interact';
-import { whatsAppLink, whatsAppWebLink } from '@/lib/site';
+import Image from 'next/image';
+import { whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
 
 const Btn = ({ children = 'Quiero mi sistema' }: { children?: React.ReactNode }) => (
   <Magnetic>
@@ -46,9 +47,10 @@ const SERVICES = [
     links: ['Plataformas SaaS', 'Aplicaciones web'],
   },
   {
-    title: 'Automatización',
-    text: 'Eliminamos tareas repetitivas con flujos que trabajan solos: cobros, recordatorios, reservas y avisos.',
-    links: ['Avisos por WhatsApp', 'Integraciones y cobros'],
+    title: 'Automatización e IA',
+    text: 'Implementamos inteligencia artificial en tu negocio: asistentes que atienden por WhatsApp y flujos que trabajan solos, de los cobros a los avisos.',
+    links: ['Asistentes con IA para WhatsApp', 'Procesos automáticos con IA', 'Avisos, integraciones y cobros'],
+    href: whatsAppAiLink,
   },
 ];
 
@@ -58,7 +60,7 @@ export function Services() {
       <div className="mx-auto max-w-[1100px] px-6">
         <Reveal className="text-center">
           <RiseText
-            text={'Sistemas, sitios y automatización.\nA medida, de punta a punta.'}
+            text={'Sistemas, sitios, automatización e IA.\nA medida, de punta a punta.'}
             accent={['A', 'medida,', 'de', 'punta', 'a', 'punta.']}
             className="text-[clamp(1.8rem,3.4vw,2.8rem)] font-medium leading-tight tracking-[-0.035em]"
           />
@@ -77,7 +79,7 @@ export function Services() {
               <p className="mt-3 min-h-[3.5rem] text-sm leading-relaxed text-black/55">{s.text}</p>
               <div className="mt-6 divide-y divide-black/5 border-t border-black/5">
                 {s.links.map((l) => (
-                  <a key={l} href={whatsAppLink} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between py-3.5 text-sm text-black/75 hover:text-black">
+                  <a key={l} href={'href' in s ? s.href : whatsAppLink} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between py-3.5 text-sm text-black/75 hover:text-black">
                     {l}
                     <ChevronRight className="h-4 w-4 text-black/30 transition-transform group-hover:translate-x-1 group-hover:text-primary" />
                   </a>
@@ -151,6 +153,57 @@ export function Voices() {
   );
 }
 
+export function Founder() {
+  return (
+    <section className="v2-light overflow-hidden py-24 md:py-28">
+      <div className="mx-auto grid max-w-[1100px] items-center gap-12 px-6 md:grid-cols-[0.9fr_1.1fr] md:gap-16">
+        <Reveal className="relative mx-auto w-full max-w-[420px]">
+          <div aria-hidden className="absolute -inset-6 rounded-[2.5rem] bg-primary/20 blur-3xl" />
+          <div className="v2-card-light relative overflow-hidden rounded-[2rem] p-2">
+            <Image src="/img/nahuel.jpg" alt="Nahuel Schmidt, fundador de Nexary" width={960} height={1200} sizes="(min-width: 768px) 420px, 90vw" className="h-auto w-full rounded-[1.6rem]" />
+            <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-xl border border-black/5 bg-white/85 px-4 py-3 backdrop-blur-md">
+              <div>
+                <p className="text-sm font-semibold tracking-tight">Nahuel Schmidt</p>
+                <p className="text-xs text-black/55">Fundador de Nexary</p>
+              </div>
+              <span className="flex items-center gap-1.5 text-xs font-medium text-primary">
+                <span className="relative flex h-2 w-2"><span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60" /><span className="relative inline-flex h-2 w-2 rounded-full bg-primary" /></span>
+                Disponible
+              </span>
+            </div>
+          </div>
+        </Reveal>
+        <div>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Quién está detrás</p>
+          <RiseText text="Hablás directo conmigo" accent={['conmigo']} className="mt-4 text-[clamp(2rem,4.2vw,3.4rem)] font-medium leading-[1.05] tracking-[-0.04em]" />
+          <Reveal delay={0.05}>
+            <p className="mt-6 max-w-[520px] text-[17px] leading-relaxed text-black/65">
+              Soy Nahuel, fundador de Nexary. Cuando nos escribís, te respondo yo: entiendo cómo funciona tu negocio, diseño la solución y la acompaño hasta que está andando.
+            </p>
+          </Reveal>
+          <Reveal delay={0.08}>
+          <ul className="mt-8 space-y-3">
+            {['Sin intermediarios: hablás con quien construye tu sistema', 'Avances reales cada semana, por WhatsApp', 'Te acompaño también después del lanzamiento'].map((t) => (
+                <li key={t} className="flex items-start gap-3 text-[15px]">
+                  <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-primary/15"><Check className="h-3.5 w-3.5 text-primary" /></span>
+                  {t}
+                </li>
+            ))}
+          </ul>
+          </Reveal>
+          <div className="mt-10">
+            <Btn>
+              <span className="inline-flex items-center gap-2">
+                <WhatsAppIcon className="h-4 w-4" /> Escribime por WhatsApp <ArrowRight className="h-4 w-4" />
+              </span>
+            </Btn>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 const FAQ = [
   ['¿Qué tipo de proyectos hacen?', 'Sistemas de gestión, plataformas SaaS, aplicaciones web, sitios y automatizaciones. Todo a medida de cómo trabaja tu negocio.'],
   ['¿Trabajan con negocios chicos?', 'Sí. Tenemos sistemas funcionando en gimnasios, complejos deportivos, comercios y negocios que trabajan con turnos.'],
@@ -203,6 +256,9 @@ export function FinalCta() {
           <br />
           que tu negocio <span className="v2-grad-text">necesita.</span>
         </h2>
+        <p className="mt-6 max-w-[560px] text-base text-white/70 md:text-lg">
+          Software a medida e inteligencia artificial aplicada a tu negocio: automatizamos lo que hoy hacés a mano.
+        </p>
         <ul className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm text-white/70">
           {['Respuesta por WhatsApp', 'Sin compromiso', 'Hecho a medida'].map((t) => (
             <li key={t} className="flex items-center gap-2">
@@ -217,9 +273,16 @@ export function FinalCta() {
             </span>
           </Btn>
         </div>
-        <a href={whatsAppWebLink} target="_blank" rel="noopener noreferrer" className="group mt-6 inline-flex items-center gap-1.5 text-sm text-white/55 transition-colors hover:text-white">
-              ¿Necesitás una página web? <span className="text-white/80 underline decoration-primary/60 underline-offset-4 group-hover:decoration-primary">También la hacemos</span> <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+        <div className="mt-6 flex flex-col items-center gap-2.5">
+          {[
+            { href: whatsAppAiLink, q: '¿Querés sumar IA a tu negocio?', a: 'Te la implementamos' },
+            { href: whatsAppWebLink, q: '¿Necesitás una página web?', a: 'También la hacemos' },
+          ].map(({ href, q, a }) => (
+            <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-1.5 text-sm text-white/55 transition-colors hover:text-white">
+              {q} <span className="text-white/80 underline decoration-primary/60 underline-offset-4 group-hover:decoration-primary">{a}</span> <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
             </a>
+          ))}
+        </div>
         <p className="mt-4 font-mono text-xs text-white/50">Respondemos en menos de 24 h</p>
       </div>
     </section>

@@ -12,8 +12,8 @@ export default function Footer() {
             La agencia <span className="text-primary">Nexary</span>
           </p>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-black/55">
-            Agencia de software argentina. Diseñamos y desarrollamos sistemas de gestión, SaaS, aplicaciones web y sitios a medida para
-            negocios que quieren crecer con tecnología.
+            Agencia de software e IA argentina. Diseñamos y desarrollamos sistemas de gestión, SaaS, aplicaciones web y sitios a medida,
+            e implementamos inteligencia artificial en negocios que quieren crecer con tecnología.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-8 text-sm md:col-span-7 md:grid-cols-3">
@@ -35,7 +35,7 @@ export default function Footer() {
         <span className="flex items-center gap-2">
           <LogoMark className="h-4 w-4" /> © {new Date().getFullYear()} Nexary. Todos los derechos reservados.
         </span>
-        <span>Software a medida</span>
+        <span>Software a medida e IA</span>
       </div>
       <FooterWave />
     </footer>
