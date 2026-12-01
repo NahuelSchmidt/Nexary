@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { LogoMark } from '@/components/layout/logo';
-import { whatsAppLink, GITHUB_URL } from '@/lib/site';
+import { whatsAppLink, INSTAGRAM_URL, LINKEDIN_URL } from '@/lib/site';
 import { FooterWave } from '@/components/v2/scenes';
 
 export default function Footer() {
@@ -27,7 +27,8 @@ export default function Footer() {
           <div className="space-y-3">
             <p className="font-medium">Contacto</p>
             <a href={whatsAppLink} target="_blank" rel="noopener noreferrer" className="block text-black/55 hover:text-black">WhatsApp</a>
-            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="block text-black/55 hover:text-black">GitHub</a>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="block text-black/55 hover:text-black">Instagram</a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="block text-black/55 hover:text-black">LinkedIn</a>
           </div>
         </div>
       </div>

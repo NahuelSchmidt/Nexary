@@ -1,4 +1,4 @@
-import { ArrowRight, ChevronRight, Check, Plus } from 'lucide-react';
+import { ArrowRight, ChevronRight, Check, Linkedin, Plus } from 'lucide-react';
 import { WhatsAppIcon } from '@/components/v2/header';
 import Reveal from '@/components/effects/reveal';
 import { testimonials } from '@/lib/testimonials';
@@ -6,7 +6,7 @@ import { RiseText, ZoomScene } from '@/components/v2/scenes';
 import { MockBuild, MockChat, MockLaunch, MockProposal } from '@/components/v2/mocks';
 import { Magnetic, SpotCard } from '@/components/v2/interact';
 import Image from 'next/image';
-import { whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
+import { LINKEDIN_URL, whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
 
 const Btn = ({ children = 'Quiero mi sistema' }: { children?: React.ReactNode }) => (
   <Magnetic>
@@ -191,12 +191,15 @@ export function Founder() {
             ))}
           </ul>
           </Reveal>
-          <div className="mt-10">
+          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Btn>
               <span className="inline-flex items-center gap-2">
                 <WhatsAppIcon className="h-4 w-4" /> Escribime por WhatsApp <ArrowRight className="h-4 w-4" />
               </span>
             </Btn>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-medium text-black/65 transition-colors hover:text-black">
+              <Linkedin className="h-4 w-4 text-[#0a66c2]" /> Seguime en LinkedIn
+            </a>
           </div>
         </div>
       </div>

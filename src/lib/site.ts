@@ -21,6 +21,8 @@ export const navLinks = [
 ];
 
 export const GITHUB_URL = 'https://github.com/NahuelSchmidt';
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/nahuel-schmidt-a248a426a/';
+export const INSTAGRAM_URL = 'https://www.instagram.com/nexary.solutions/';
 
 // Booking API of the Nexary CRM: free slots come from its agenda, and a booking lands there with
 // WhatsApp confirmation and reminders. Set NEXT_PUBLIC_BOOKING_API_URL=off to fall back to the
