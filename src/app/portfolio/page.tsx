@@ -6,8 +6,10 @@ import CtaSection from '@/components/sections/cta-section';
 import { projects } from '@/lib/projects';
 
 export const metadata: Metadata = {
-  title: 'Proyectos — Nexary',
-  description: 'Sistemas, plataformas SaaS y sitios web desarrollados por Nexary.',
+  title: 'Proyectos: sistemas, SaaS y páginas web',
+  description:
+    'Proyectos reales de Nexary: Turnify (turnos online), Folium (ventas y stock), NexaGym, SportNex y páginas web para negocios.',
+  alternates: { canonical: '/portfolio' },
 };
 
 export default function PortfolioPage() {

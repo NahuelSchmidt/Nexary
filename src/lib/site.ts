@@ -20,6 +20,8 @@ export const navLinks = [
   { href: '/contact', label: 'Contacto' },
 ];
 
+export const SITE_URL = 'https://www.nexary.solutions';
+
 export const GITHUB_URL = 'https://github.com/NahuelSchmidt';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/nahuel-schmidt-a248a426a/';
 export const INSTAGRAM_URL = 'https://www.instagram.com/nexary.solutions/';

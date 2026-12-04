@@ -2,8 +2,10 @@ import type { Metadata } from 'next';
 import CtaSection from '@/components/sections/cta-section';
 
 export const metadata: Metadata = {
-  title: 'Contacto — Nexary',
-  description: 'Escribinos por WhatsApp y contanos sobre tu proyecto.',
+  title: 'Contacto',
+  description:
+    'Contanos tu proyecto por WhatsApp: páginas web, sistemas de gestión, apps o inteligencia artificial para tu negocio. Te respondemos en el día.',
+  alternates: { canonical: '/contact' },
 };
 
 export default function ContactPage() {

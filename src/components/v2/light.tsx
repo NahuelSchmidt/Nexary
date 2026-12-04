@@ -205,7 +205,7 @@ export function Founder() {
   );
 }
 
-const FAQ = [
+export const FAQ: [string, string][] = [
   ['¿Qué tipo de proyectos hacen?', 'Sistemas de gestión, plataformas SaaS, aplicaciones web, sitios y automatizaciones. Todo a medida de cómo trabaja tu negocio.'],
   ['¿Trabajan con negocios chicos?', 'Sí. Tenemos sistemas funcionando en gimnasios, complejos deportivos, comercios y negocios que trabajan con turnos.'],
   ['¿Cómo arrancamos?', 'Nos escribís por WhatsApp, charlamos sobre tu negocio y te proponemos una solución. Sin compromiso.'],

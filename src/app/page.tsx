@@ -2,10 +2,12 @@ import { Hero, Showcase } from '@/components/v2/dark';
 import { BuildScene, CollageScene, ExperienceScene, ProductsScene, SaasScene, WordScene } from '@/components/v2/scenes';
 import { Challenge, Faq, FinalCta, Founder, Process, Services, Voices } from '@/components/v2/light';
 import { Booking } from '@/components/v2/booking';
+import { FaqJsonLd } from '@/components/structured-data';
 
 export default function Home() {
   return (
     <>
+      <FaqJsonLd />
       <Hero />
       <Showcase />
       <BuildScene />
