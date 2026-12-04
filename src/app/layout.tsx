@@ -5,7 +5,6 @@ import '@/components/v2/v2.css';
 import Navbar from '@/components/v2/header';
 import Footer from '@/components/v2/footer';
 import WhatsAppFloatingButton from '@/components/whatsapp-floating-button';
-import CustomCursor from '@/components/effects/custom-cursor';
 import SmoothScroll from '@/components/v2/smooth-scroll';
 import { cn } from '@/lib/utils';
 
@@ -49,7 +48,6 @@ export default function RootLayout({
         <main className="flex-grow">{children}</main>
         <Footer />
         <WhatsAppFloatingButton />
-        <CustomCursor />
         <SmoothScroll />
       </body>
     </html>

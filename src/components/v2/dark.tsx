@@ -4,7 +4,7 @@ import { ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, Eye, MessagesSquar
 import Reveal from '@/components/effects/reveal';
 import ShowcaseVideo from '@/components/v2/showcase-video';
 import { DrawLines } from '@/components/v2/scenes';
-import { BlurWords, Magnetic } from '@/components/v2/interact';
+import { BlurWords, PointerGlow } from '@/components/v2/interact';
 import HeroTyper from '@/components/v2/hero-typer';
 import { projects } from '@/lib/projects';
 import { whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
@@ -27,6 +27,7 @@ export function Hero() {
         <div className="v2-ray c" />
         <div className="v2-rays-dots" />
       </div>
+      <PointerGlow />
       <div className="relative mx-auto flex min-h-[100svh] max-w-[1200px] flex-col items-center justify-center px-6 pb-16 pt-32 text-center">
         <h1 className="min-h-[3.1em] text-[clamp(2.4rem,10.5vw,6.5rem)] font-semibold leading-[1.02] tracking-[-0.045em] md:min-h-0">
           <BlurWords lines={[['Tu', 'negocio,']]} accentFrom={[9, 0]} />
@@ -48,7 +49,6 @@ export function Hero() {
         </div>
         <div className="v2-in mt-8" style={{ animationDelay: '1.05s' }}>
          <div className="flex flex-col items-center gap-3 sm:flex-row">
-          <Magnetic>
             <a
               href={whatsAppLink}
               target="_blank"
@@ -57,15 +57,12 @@ export function Hero() {
             >
               Quiero mi sistema <ArrowRight className="h-4 w-4" />
             </a>
-          </Magnetic>
-          <Magnetic>
             <a
               href="/#agendar"
               className="inline-flex items-center gap-2 rounded-md border border-white/20 px-6 py-3.5 text-base font-medium text-white transition-colors hover:border-primary/70 hover:text-primary"
             >
               <CalendarDays className="h-4 w-4" /> Agendar llamada
             </a>
-          </Magnetic>
          </div>
         </div>
         <div className="v2-in" style={{ animationDelay: '1.2s' }}>

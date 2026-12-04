@@ -4,16 +4,14 @@ import Reveal from '@/components/effects/reveal';
 import { testimonials } from '@/lib/testimonials';
 import { RiseText, ZoomScene } from '@/components/v2/scenes';
 import { MockBuild, MockChat, MockLaunch, MockProposal } from '@/components/v2/mocks';
-import { Magnetic, SpotCard } from '@/components/v2/interact';
+import { SpotCard } from '@/components/v2/interact';
 import Image from 'next/image';
 import { LINKEDIN_URL, whatsAppAiLink, whatsAppLink, whatsAppWebLink } from '@/lib/site';
 
 const Btn = ({ children = 'Quiero mi sistema' }: { children?: React.ReactNode }) => (
-  <Magnetic>
     <a href={whatsAppLink} target="_blank" rel="noopener noreferrer" className="inline-block rounded-md bg-primary px-5 py-3 text-sm font-medium text-black shadow-[0_10px_40px_-12px_rgba(34,197,94,0.7)]">
       {children}
     </a>
-  </Magnetic>
 );
 
 export function Challenge() {

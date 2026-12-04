@@ -170,12 +170,6 @@
   }
 }
 
-/* Custom cursor: hide the native one only when ours is active */
-html.has-custom-cursor,
-html.has-custom-cursor * {
-  cursor: none !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
